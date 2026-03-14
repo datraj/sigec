@@ -168,7 +168,7 @@ async function callClaude(system, user) {
     method: "POST",
     headers: {
       "Content-Type": "application/json",
-      "x-api-key": "TU_API_KEY_AQUÍ",          // ← agregá esto
+      const apiKey = import.meta.env.VITE_ANTHROPIC_API_KEY,          // ← agregá esto
       "anthropic-version": "2023-06-01",         // ← y esto
       "anthropic-dangerous-direct-browser-access": "true"  // ← necesario para llamadas desde el browser
     },
