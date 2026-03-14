@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/SIGEC/static/css/main.e6c13ad2.css",
+    "main.js": "/SIGEC/static/js/main.c2f29f0e.js",
+    "static/js/453.6ca02b13.chunk.js": "/SIGEC/static/js/453.6ca02b13.chunk.js",
+    "index.html": "/SIGEC/index.html",
+    "main.e6c13ad2.css.map": "/SIGEC/static/css/main.e6c13ad2.css.map",
+    "main.c2f29f0e.js.map": "/SIGEC/static/js/main.c2f29f0e.js.map",
+    "453.6ca02b13.chunk.js.map": "/SIGEC/static/js/453.6ca02b13.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e6c13ad2.css",
+    "static/js/main.c2f29f0e.js"
+  ]
+}
